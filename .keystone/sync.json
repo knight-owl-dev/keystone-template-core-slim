@@ -1,0 +1,9 @@
+{
+  "source": "keystone",
+  "branch": "main",
+  "commit": "0ba8d193005bf853861e07f7d56759586165d1b5",
+  "version": "v2.5.3",
+  "template": "keystone-template-core-slim",
+  "timestamp": "2027-01-02T03:13:37Z",
+  "note": "This file was created by the sync process"
+}

@@ -1,0 +1,42 @@
+# shortcuts.yaml — Your book's shortcuts
+#
+# Define your own vocabulary on top of Keystone's system shortcuts (align,
+# font, figure, etc.). A new shortcut builds on the shortcut its class names;
+# defining a system shortcut's name shadows it, and deleting the entry
+# restores it.
+#
+# Format:
+#   shortcut-name:
+#     class: another-shortcut
+#     interface:
+#       attr-name:
+#         bind: class.attr
+#         default: value
+#
+# The lines starting with @ in the examples below describe a shortcut to your
+# editor: its class, the one it builds on, and its attributes. Keep the empty
+# line above them. A build ignores them:
+# https://keystone.knight-owl.dev/shortcuts/writing-shortcuts/#annotations
+#
+# Example — a named font preset, inheriting font's size and style:
+
+#   # @class garamond : font - Text in EB Garamond.
+#   # @attr family = eb-garamond
+#   garamond:
+#     class: font
+#     interface:
+#       family:
+#         default: eb-garamond
+#
+# Example — a chain shortcut building on the preset above:
+
+#   # @class small-garamond : garamond - Small text in EB Garamond.
+#   # @attr size = small
+#   small-garamond:
+#     class: garamond
+#     interface:
+#       size:
+#         default: small
+#
+# See https://keystone.knight-owl.dev/shortcuts/writing-shortcuts/ for the full
+# interface system reference.

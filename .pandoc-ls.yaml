@@ -1,0 +1,21 @@
+# .pandoc-ls.yaml — Your book's shortcuts and fonts, for your editor
+#
+# Tells an editor with Pandoc support which files describe them. A build doesn't
+# read it. See
+# https://keystone.knight-owl.dev/getting-started/editors/
+
+# The chapters, in order.
+files: publish.txt
+
+# Keystone's own shortcuts and fonts.
+library:
+  - .keystone/symbols.md
+
+# Your own shortcuts and fonts.
+annotations:
+  - shortcuts.yaml
+  - fonts/fonts-registry.yaml
+
+# How to mark a class nothing describes. It still builds, so this isn't a warning.
+diagnostics:
+  unknown-class: information
